@@ -1,6 +1,6 @@
 * {margin: 0;padding: 0;   box-sizing: border-box;}
 :root {
-    --cor--primaria: #b6c924;
+    --cor--primaria: #000000;
     --cor--texto: #000000;
 }
 body {
@@ -8,32 +8,84 @@ body {
     padding: 20px;
     margin: 20px;
 }
+.REDES {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.cabeçalho {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px;
+}
+.conteúdo {
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 #projetos{
-    color: rgb(121, 52, 14);
+    color: rgb(0, 0, 0);
     font-size: 20px;
 }
 #habilidades {
-    color: rgb(121, 52, 14);
+    color: rgb(0, 0, 0);
     font-size: 20px;
     align-content: center;
     display: flex;
     justify-content: center;
 }
-h1 {
-    color: red;
+#nome {
+    color: rgb(0, 0, 0);
     font-size: 30px;
     align-items: center;
     display: flex;
     justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
-.h2t {
-    color: rgb(93, 135, 93);
+#breveresumo {
+    color: rgb(0, 0, 0);
     font-size: 20px;
     text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.imagensrede {
+    margin-left: 10px;
+    text-align: center;
+    justify-content: center;
+    display: flex ;
+    width: 20px;
+    height: 20px;
+}
+
+.h2t {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+}
+.gif {
+    display: block;
+    margin: 0 auto;
 }
 img {
     transition: all 0.4s ease-out;
 }
 img:hover {
     transform: scale(1.1);
+}
+.rodapé {
+    text-align: center;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
